@@ -1,0 +1,15 @@
+shield: true
+reload: "§b§l[等级系统]§a重载成功"
+upgrade: "§b§l[等级系统]§a升级成功"
+noPermission: "§b§l[等级系统]§e(<v>)需要突破权限(<v1>)"
+level:
+  add: "§b§l[等级系统]§a你添加了(<v>)等级(<v1>)"
+  set: "§b§l[等级系统]§a你设置了(<v>)等级(<v1>)"
+  take: "§b§l[等级系统]§a你扣除了(<v>)等级(<v1>)"
+exp:
+  add: "§b§l[等级系统]§a你添加了(<v>)经验(<v1>)"
+  set: "§b§l[等级系统]§a你设置了(<v>)经验(<v1>)"
+  take: "§b§l[等级系统]§a你扣除了(<v>)经验(<v1>)"
+nullPlayer: "§b§l[等级系统]§c没有这个(<v>)玩家"
+thereIsNoRank: "§b§l[等级系统]§c没有这个(<v>)等级"
+numberFormatException: "§b§l[等级系统]§e请输入数字"

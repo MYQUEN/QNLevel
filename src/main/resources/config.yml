@@ -1,0 +1,25 @@
+sync: true #同步原版等级
+originalExp: true #使用原版经验
+originalExpDrop: false #使用原版经验掉落
+inheritedLevel: "等级1" #这个是继承原版经验同步等级/选择一个等级uuid
+
+#获取变量
+#%level_level_等级的uuid% 返回等级
+#%level_levelMax_等级的uuid% 返回最大等级
+#%level_exp_等级的uuid% 返回经验
+#%level_expMax_等级的uuid% 返回最大经验
+#%level_expPercentage_等级的uuid% 返回经验百分比
+#%level_permission_等级的uuid% 返回需要权限
+#%level_title_等级的uuid% 返回需要权限
+
+#MythicMobs掉落
+#ll_等级的uuid 1 1 掉落经验
+
+#指令
+#ll reload 重载插件
+#ll exp 等级的uuid add 1 添加经验
+#ll exp 等级的uuid set 1 设置经验
+#ll exp 等级的uuid take 1 扣除经验
+#ll level 等级的uuid add 1 添加经验
+#ll level 等级的uuid set 1 设置经验
+#ll level 等级的uuid take 1 扣除经验

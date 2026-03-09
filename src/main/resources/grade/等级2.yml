@@ -1,0 +1,16 @@
+uuid: "等级2" #随便填不要同步其他等级uuid
+bonus: "%ap_经验加成:max%" #经验加成
+defaultTitle: "默认称号" #默认称号
+functionSwitch: true #函数开关
+function: #等级函数计算
+  level: 30
+  exp: 10*(1+%level_level_等级2%)
+command:
+  1: #这个是到达这个等级触发
+    - "[op]say 天赋点"
+attribute:
+  1:  #这个是到达或者大于这个等级获得
+    - "物理伤害 10"
+title: #头衔
+  10: "xxx"
+  20: "xxx1"

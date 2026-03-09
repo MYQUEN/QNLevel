@@ -1,0 +1,19 @@
+name: QNLevel
+version: 1.0.0
+main: org.quen.qnlevel.QNLevel
+load: POSTWORLD
+authors: [MYQUEN]
+depend:
+  - MythicMobs
+  - PlaceholderAPI
+softdepend:
+  - AttributePlus
+  - Redis
+commands:
+  Level:
+    aliases:
+      - qnll
+    permission: Level.Permission
+    permission-message: 你没有权限
+    usage: §c指令错误
+

@@ -1,0 +1,54 @@
+# 选择数据库 SQLite,MySQL,PostgreSQL,Oracle,SQLServer,MariaDB
+selectTheType: "SQLite"
+
+# 加入游戏加载数据延迟（毫秒）
+getDelay: 2000
+
+# 循环保存间隔（单位：tick，20 tick = 1秒）
+delay: 6000
+
+# Oracle表名通常大写/建议用大写到时候会自己变小写
+table: "Level"
+
+SQLite:
+  file: "data.db"  # 数据库文件名，空字符串则使用插件默认目录
+
+MySQL:
+  host: "localhost"
+  port: "3306"  # Mysql默认端口也是3306
+  database: "QnCore"
+  user: "root"
+  password: "你的密码"
+  setUrl: "jdbc:mysql://%s:%s/%s?autoReconnect=true&useSSL=false&characterEncoding=UTF-8&serverTimezone=Asia/Shanghai&rewriteBatchedStatements=true"
+
+PostgreSQL:
+  host: "localhost"
+  port: "5432"  # PostgreSQL默认端口是5432
+  database: "QnCore"
+  user: "postgres"
+  password: "你的密码"
+  setUrl: "jdbc:postgresql://%s:%s/%s?ssl=false&stringtype=unspecified&prepareThreshold=3"
+
+Oracle:
+  host: "localhost"
+  port: "1521"  # Oracle默认端口是1521
+  database: "QnCore"
+  user: "system"
+  password: "你的密码"
+  setUrl: "jdbc:oracle:thin:@%s:%s:%s"
+
+SQLServer:
+  host: "localhost"
+  port: "1433"  # SQL Server默认端口是1433
+  database: "QnCore"
+  user: "sa"
+  password: "你的密码"
+  setUrl: "jdbc:sqlserver://%s:%s;databaseName=%s;encrypt=false;trustServerCertificate=true"
+
+MariaDB:
+  host: "localhost"
+  port: "3306"  # MariaDB默认端口也是3306
+  database: "QnCore"
+  user: "root"
+  password: "你的密码"
+  setUrl: "jdbc:mariadb://%s:%s/%s?useSSL=false&characterEncoding=UTF-8&serverTimezone=Asia/Shanghai&rewriteBatchedStatements=true"
