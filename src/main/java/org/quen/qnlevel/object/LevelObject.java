@@ -65,7 +65,7 @@ public class LevelObject {
                 if (!level.contains(".")) {
                     if (this.level <= Integer.parseInt(level)) {
                         if (this.level == Integer.parseInt(level) && configuration.getConfigurationSection("level").getConfigurationSection(level).getString("permission") != null && Config.message.getBoolean("shield")) {
-                            MessageUtil.sendRawMessage(Bukkit.getPlayer(UUID.fromString(this.playerUuid)), Config.message.getString("noPermission").replace("<v1>", configuration.getConfigurationSection("level").getConfigurationSection(level).getString("permission")));
+                            MessageUtil.sendRawMessage(Bukkit.getPlayer(UUID.fromString(this.playerUuid)), Config.message.getString("noPermission").replace("<v>", uuid).replace("<v1>", configuration.getConfigurationSection("level").getConfigurationSection(level).getString("permission")));
                         }
                     }
                 }
