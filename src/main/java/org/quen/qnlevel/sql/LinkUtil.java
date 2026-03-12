@@ -39,8 +39,10 @@ public class LinkUtil {
         } else {
             if (Bukkit.getPluginManager().isPluginEnabled("Redis")) {
                 String dbData = RedisUtil.get(plugin, "data|" + playerUuid);
-                login.put(playerUuid, true);
-                return processingPlayerObject(playerUuid, dbData);
+                if(dbData != null) {
+                    login.put(playerUuid, true);
+                    return processingPlayerObject(playerUuid, dbData);
+                }
             }
             String dbData = SqlLinkUtil.loadData(playerUuid, table, selectTheType);
             login.put(playerUuid, true);
