@@ -10,7 +10,6 @@ import org.quen.qnlevel.api.ComputeApi;
 import org.quen.qnlevel.listener.MythicLowerVersionListener;
 import org.quen.qnlevel.listener.PlayerListener;
 import org.quen.qnlevel.manager.PlayerManager;
-import org.quen.qnlevel.network.Client;
 import org.quen.qnlevel.object.LevelObject;
 import org.quen.qnlevel.object.PlayerObject;
 import org.quen.qnlevel.papi.LevelPapi;
@@ -28,15 +27,6 @@ public final class QNLevel extends JavaPlugin {
     public void onEnable() {
         main = this;
         Config.reload();
-        if (!Client.authorization(main, "Mc80.starmc.cn", 42657, Config.config.getString("user"), Config.config.getString("authorization"))) {
-            getLogger().severe("===================================");
-            getLogger().severe(main.getName() + "插件授权失败！");
-            getLogger().severe("===================================");
-            main.getServer().getPluginManager().disablePlugin(this);
-            return;
-        } else {
-            getLogger().info("§a§l" + main.getName() + "插件授权成功");
-        }
         main.loadCommand();
         main.loadListener();
         main.loadPapi();

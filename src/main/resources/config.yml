@@ -1,6 +1,3 @@
-user: "" #账号
-authorization: "" #授权码
-
 sync: true #同步原版等级
 originalExp: true #使用原版经验
 originalExpDrop: false #使用原版经验掉落
